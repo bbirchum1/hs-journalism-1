@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  NEWSROOM WARM-UP APP — GitHub Pages wrapper page
+  Deploy this file to the course widget repo (e.g. github.com/optimaondemand/journ1-widgets)
+  and embed the GitHub Pages URL in Canvas via <iframe> (see canvas-interactive-widgets).
+
+  INSTRUCTOR SETUP (2 steps):
+  1) In Canva, open the Newsroom app design → Share → More → Embed → copy the SMART EMBED
+     iframe URL. Paste it into the src="" of the iframe marked "CANVA EMBED" below, and
+     DELETE the .fallback panel (or leave it as a no-headset backup).
+  2) AUDIT THE APP CONTENT before going live: per the course CLAUDE.md, the newsroom app must
+     NOT teach "fact vs. opinion." Reframe any such section to verified claim / attributed
+     claim / unestablished evaluative characterization. Check the claims section especially.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Newsroom Warm-Up</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #F4F9FC; color: #1a2340; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 16px; }
+  .bar { background: #0E1C42; border-bottom: 4px solid #55C8E8; border-radius: 10px 10px 0 0; padding: 16px 22px; }
+  .bar .kick { font-size: 12px; color: #55C8E8; letter-spacing: .04em; }
+  .bar .title { font-size: 22px; color: #fff; margin-top: 4px; }
+  .embed { position: relative; width: 100%; padding-bottom: 62%; background: #E8F6FB; border: 1px solid #C5DCE5; border-top: none; overflow: hidden; }
+  .embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+  .fallback { border: 1px solid #C5DCE5; border-top: none; border-radius: 0 0 10px 10px; background: #fff; padding: 22px; }
+  .fallback h2 { font-size: 16px; color: #1B6A94; margin: 0 0 6px; }
+  .fallback p { font-size: 17px; line-height: 1.6; margin: 0 0 12px; }
+  .prompt { background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 14px 18px; font-size: 17px; line-height: 1.6; }
+  .note { font-size: 13px; color: #6b7a99; margin-top: 12px; font-style: italic; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <div class="kick">JOURNALISM 1 / YEARBOOK &middot; STAFF HUB</div>
+      <div class="title">&#128240; Newsroom Warm-Up</div>
+    </div>
+
+    <!-- ===== CANVA EMBED — INSTRUCTOR: paste the Canva Smart Embed URL into src, then remove .fallback =====
+    <div class="embed">
+      <iframe src="PASTE_CANVA_EMBED_URL_HERE" allow="fullscreen" loading="lazy" title="Newsroom Warm-Up (Canva)"></iframe>
+    </div>
+    ============================================================================================ -->
+
+    <!-- Self-contained fallback so the warm-up always works, even before the Canva app is wired in
+         or when a student has no access. Keep or delete per instructor setup step 1. -->
+    <div class="fallback">
+      <h2>THIS WEEK&rsquo;S BELL-RINGER</h2>
+      <p>Take three minutes. Answer in your journalist&rsquo;s notebook &mdash; a sentence or two is enough.</p>
+      <div class="prompt">
+        When something big happens at school or in the world, where do you go to find out what <em>really</em> happened &mdash; and what does that source do that earns your trust?
+      </div>
+      <p class="note">Your teacher may replace this panel with the interactive Newsroom app. Either way, bring your answer to today&rsquo;s session.</p>
+    </div>
+  </div>
+</body>
+</html>

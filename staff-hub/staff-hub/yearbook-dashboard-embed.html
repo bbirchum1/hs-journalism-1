@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  YEARBOOK DASHBOARD APP — GitHub Pages wrapper page
+  Deploy this file to the course widget repo (e.g. github.com/optimaondemand/journ1-widgets)
+  and embed the GitHub Pages URL in Canvas via <iframe> (see canvas-interactive-widgets).
+
+  The Yearbook Dashboard is the staff's weekly drafting / brainstorming surface and the
+  deliberate stand-in for TreeRing while TreeRing access is unconfirmed. Drafting lives here
+  and in MS365; TreeRing is a separable export destination added later.
+
+  INSTRUCTOR SETUP (2 steps):
+  1) In Canva, open the Yearbook Dashboard design → Share → More → Embed → copy the SMART EMBED
+     iframe URL. Paste it into the src="" of the iframe marked "CANVA EMBED" below, and
+     DELETE the .fallback panel (or leave it as a backup).
+  2) AUDIT THE APP CONTENT before going live: per the course CLAUDE.md, reframe any
+     "fact vs. opinion" language to verified / attributed / unestablished evaluative.
+  ============================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yearbook Dashboard</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #F4F9FC; color: #1a2340; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 16px; }
+  .bar { background: #0E1C42; border-bottom: 4px solid #55C8E8; border-radius: 10px 10px 0 0; padding: 16px 22px; }
+  .bar .kick { font-size: 12px; color: #55C8E8; letter-spacing: .04em; }
+  .bar .title { font-size: 22px; color: #fff; margin-top: 4px; }
+  .embed { position: relative; width: 100%; padding-bottom: 66%; background: #E8F6FB; border: 1px solid #C5DCE5; border-top: none; overflow: hidden; }
+  .embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+  .fallback { border: 1px solid #C5DCE5; border-top: none; border-radius: 0 0 10px 10px; background: #fff; padding: 22px; }
+  .fallback h2 { font-size: 16px; color: #1B6A94; margin: 0 0 6px; }
+  .fallback p { font-size: 17px; line-height: 1.6; margin: 0 0 12px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 12px; }
+  .card { flex: 1; min-width: 200px; background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 6px; padding: 14px 18px; }
+  .card h3 { font-size: 15px; color: #0E1C42; margin: 0 0 6px; }
+  .card p { font-size: 15px; line-height: 1.55; margin: 0; }
+  .note { font-size: 13px; color: #6b7a99; margin-top: 14px; font-style: italic; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <div class="kick">JOURNALISM 1 / YEARBOOK &middot; STAFF HUB</div>
+      <div class="title">&#128221; Yearbook Dashboard &mdash; Drafting Space</div>
+    </div>
+
+    <!-- ===== CANVA EMBED — INSTRUCTOR: paste the Canva Smart Embed URL into src, then remove .fallback =====
+    <div class="embed">
+      <iframe src="PASTE_CANVA_EMBED_URL_HERE" allow="fullscreen" loading="lazy" title="Yearbook Dashboard (Canva)"></iframe>
+    </div>
+    ============================================================================================ -->
+
+    <!-- Self-contained fallback so drafting always has a home, even before the Canva app is wired in. -->
+    <div class="fallback">
+      <h2>YOUR DRAFTING HOME</h2>
+      <p>This is where the staff drafts, pitches, and lays out spreads on writing-workshop and production days. Until the interactive Dashboard is wired in, use these working surfaces &mdash; nothing about your work depends on any one tool.</p>
+      <div class="grid">
+        <div class="card"><h3>&#128221; Draft copy</h3><p>Write articles, captions, and pitches in <strong>Word</strong>, saved to your OneDrive course folder.</p></div>
+        <div class="card"><h3>&#128202; Plan &amp; pitch</h3><p>Build layout mockups and pitch decks in <strong>PowerPoint</strong>.</p></div>
+        <div class="card"><h3>&#128193; Assets</h3><p>Keep photos and logs in your OneDrive <strong>Photos</strong> folder.</p></div>
+      </div>
+      <p class="note">TreeRing is the eventual production destination; when access is confirmed, an &ldquo;export to TreeRing&rdquo; step will be added. Nothing here breaks if TreeRing changes.</p>
+    </div>
+  </div>
+</body>
+</html>
